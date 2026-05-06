@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586037250183",
+    "project_id": "lab4-firebase-964af",
+    "storage_bucket": "lab4-firebase-964af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586037250183:android:1abba8912ef6c5791a9022",
+        "android_client_info": {
+          "package_name": "com.example.lab4_aqil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZtax7fCZ3qzFU3t32np5iv70ME1g8OAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
